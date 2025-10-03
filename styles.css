@@ -1,0 +1,153 @@
+/* Minimal styles plus media queries used across tasks */
+:root {
+  --max-width: 1100px;
+  --card-shadow:0 10px 28px rgba(2,12,32,0.08);
+}
+
+body {
+    font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial; 
+    margin:0;
+    background-color: lightpink;
+}
+
+.navbar {
+    background-color: lightgoldenrodyellow;
+    box-shadow: var(--card-shadow);
+}
+
+.container {
+    max-width:var(--max-width);
+} 
+
+.border {
+    background-color: lightgoldenrodyellow;
+}
+/* ---- Generic box styling for Task1 ---- */
+.boxes {
+    display:flex;
+    gap:16px;
+}
+
+.box {
+    flex:1;
+    padding:24px;
+    text-align:center;
+    background-color: lightgoldenrodyellow;
+    box-shadow: var(--card-shadow);
+}
+
+.box img {
+    width: 100%;          /* картинка занимает всю ширину контейнера */
+    height: 300px;        /* фиксированная высота */
+    object-fit: cover;    /* обрезает картинку, сохраняя пропорции */
+    display: block;       /* убираем возможные лишние отступы */
+}
+
+.card {
+    background-color: lightgoldenrodyellow;
+    box-shadow: var(--card-shadow);
+}
+.card-img-top {
+    height: 400px;        /* фиксируем высоту */
+    object-fit: cover;    /* обрезает лишнее, но сохраняет пропорции */
+    width: 100%;         /* растягивает по ширине карточки */
+}
+
+footer {
+    background-color: lightgoldenrodyellow;
+}
+/* ---- Responsive Typography (Task0) ---- */
+.title {
+    font-weight:600
+}
+/* Mobile first: small fonts */
+@media (max-width:599px){
+    h1 {
+        font-size:1.4rem
+    }
+    h2 {
+        font-size:1.15rem
+    }
+    h3 {
+        font-size:1rem
+    }
+    p {
+        font-size:0.95rem
+    }
+}
+
+/* Tablet: 600px and up */
+@media (min-width: 600px) {
+    h1 {
+        font-size:1.8rem
+    }
+    h2 {
+        font-size:1.3rem
+    }
+    h3 {
+        font-size:1.1rem
+    }
+    p {
+        font-size:1rem
+    }
+}
+
+/* Desktop: 900px and up */
+@media (min-width: 900px) {
+    h1 {
+        font-size:2.2rem
+    }
+    h2 {
+        font-size:1.6rem
+    }
+    h3 {
+        font-size:1.25rem
+    }
+    p {
+        font-size:1.05rem
+    }
+}
+
+/* ---- Task1 layout breakpoints ---- */
+/* Mobile: stacked (default) — use column direction */
+@media (max-width:599px) {
+    .boxes{flex-direction:column}
+}
+/* Tablet: two in a row */
+@media (min-width:600px) {
+    .boxes {
+        flex-wrap:wrap
+    }
+    .box {
+        flex-basis:48%
+    }
+}
+/* Desktop: three in a row */
+@media (min-width:900px) {
+    .boxes {
+        flex-direction:row
+    }
+    .box {
+        flex-basis:0
+    }
+}
+
+/* ---- Portfolio tweaks (Task4) ---- */
+/* On small screens reduce spacing and hide sidebar to save space */
+@media (max-width:599px) {
+    .sidebar {
+        display:block;
+        margin-top:1rem
+    }
+}
+
+@media (min-width:600px) {
+    .sidebar {
+        display:block;
+        margin-top:1rem
+    }
+}
+
+/* keep styles minimal — no heavy design */
+
+/* End of styles.css */
